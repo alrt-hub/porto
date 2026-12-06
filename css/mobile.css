@@ -1,0 +1,20 @@
+.content__box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.trending{
+    flex-wrap: wrap;
+}
+.trending_item{
+    width: 100%;
+}
+.content__item{
+    flex-direction: column;
+}
+.content__item__img{
+    max-width: 793px;
+}
+.product_item{
+    width: 100%;
+}
