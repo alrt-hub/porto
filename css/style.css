@@ -153,6 +153,7 @@ a {
 	max-width: 1660px;
 	margin: 0 auto 0 auto;
 	box-sizing: border-box;
+	padding-left: 10px;
 }
 
 .trending_item::before {
