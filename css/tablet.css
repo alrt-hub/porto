@@ -1,14 +1,34 @@
+
+.header__block{
+    max-width: 100%;
+}
+.head__list{
+    display: none;
+}
+.head__list__logo{
+	display: block;
+   
+}
 .trending{
     flex-wrap: wrap;
 }
 .trending_item{
     width: 50%;
 }
+.content-box{
+    margin:0;
+}
+.content{
+    margin: 0;
+}
 .content__item{
     flex-direction: column;
 }
 .content__item__img{
     max-width: 793px;
+}
+.new_news__box{
+    margin: 0;
 }
 .product_item{
     width: 50%;
